@@ -34,10 +34,10 @@ const Header = () => {
           <div className="right-widget d-flex align-items-center">
             <ul className="d-flex lang-select style-none">
               <li>
-                <a href="#">En.</a>
+                <Link to="/" alt='' >En.</Link>
               </li>
               <li>
-                <a href="#">Ru</a>
+                <Link to="/">Ru</Link>
               </li>
             </ul>
             <button

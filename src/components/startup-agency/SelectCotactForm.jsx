@@ -38,7 +38,7 @@ const customStyles = {
 };
 
 export const SelectCotactForm = () => {
-   const [selectedOption, setSelectedOption] = useState({ value: "Information", label: "Information" });
+   const [selectedOption] = useState({ value: "Information", label: "Information" });
 
    return (
       <div className="input-group-meta form-group mb-25 d-flex flex-column">

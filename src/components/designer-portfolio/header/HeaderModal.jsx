@@ -3,7 +3,7 @@ import { SelectCotactForm } from "../../startup-agency/SelectCotactForm";
 
 const HeaderModal = () => {
    const [name, setName] = useState("");
-   const [url, setUrl] = useState("www.owee.sk");
+   const [url] = useState("www.owee.sk");
    const [message, setMessage] = useState("");
    // const urlDirect = "http://localhost:443/mail";
    const urlDirect = "http://gnode-express-env.eba-5dupkbmh.eu-central-1.elasticbeanstalk.com/"

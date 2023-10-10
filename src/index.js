@@ -1,15 +1,13 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
-import App from "./App";
-import { BrowserRouter } from "react-router-dom";
-import { HelmetProvider } from "react-helmet-async";
-import "photoswipe/dist/photoswipe.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap";
+import "photoswipe/dist/photoswipe.css";
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { HelmetProvider } from "react-helmet-async";
+import { BrowserRouter } from "react-router-dom";
 import "react-toastify/dist/ReactToastify.css";
+import App from "./App";
 import "./assets/main.scss";
-import { initializeApp } from "firebase/app";
-import { getAnalytics,logEvent  } from "firebase/analytics";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 // const firebaseConfig = {

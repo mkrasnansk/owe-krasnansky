@@ -3,6 +3,7 @@ import img1 from "../../assets/images/icon/icon_113.svg";
 import img2 from "../../assets/images/icon/icon_114.svg";
 import img3 from "../../assets/images/icon/icon_115.svg";
 import img4 from "../../assets/images/icon/icon_116.svg";
+import { Link } from "react-router-dom";
 
 const FeatureSection = () => {
   const featureContent = [
@@ -44,15 +45,15 @@ const FeatureSection = () => {
           </div>
           <div className="title-wrapper">
             <h4>
-              <a href="#">{feature.title}</a>
+              <Link to="/">{feature.title}</Link>
             </h4>
             <p>{feature.text}</p>
           </div>
           {/* <!-- /.title-wrapper --> */}
 
-          <a href="#" className="arrow tran3s">
+          <Link to="/" className="arrow tran3s">
             <i className="bi bi-arrow-up-right"></i>
-          </a>
+          </Link>
         </div>
       ))}
     </>
