@@ -200,7 +200,7 @@
    color: #fff;
 }
 body {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-weight: normal;
    font-size: 18px;
    position: relative;
@@ -240,7 +240,7 @@ h3 {
 .h4,
 h4 {
    font-size: 24px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
 }
 .h5,
 h5 {
@@ -437,7 +437,7 @@ h6 {
    bottom: 4px;
 }
 .title-style-four .title {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 58px;
    line-height: 1.24em;
    margin-bottom: 0;
@@ -446,7 +446,7 @@ h6 {
    color: #fff;
 }
 .title-style-five .title {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 68px;
    line-height: 1.18em;
    margin-bottom: 0;
@@ -462,7 +462,7 @@ h6 {
    padding-bottom: 12px;
 }
 .title-style-six .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 58px;
    line-height: 1.24em;
    letter-spacing: 0px;
@@ -480,7 +480,7 @@ h6 {
    color: #fff;
 }
 .title-style-seven .title {
-   font-family: "gorditablack";
+   font-family: "Nunito";
    font-size: 100px;
    line-height: 1em;
    letter-spacing: -2px;
@@ -516,7 +516,7 @@ h6 {
    z-index: 1;
 }
 .title-style-eight .title {
-   font-family: "gorditablack";
+   font-family: "Nunito";
    font-size: 82px;
    line-height: 1.15em;
    letter-spacing: -2px;
@@ -536,7 +536,7 @@ h6 {
    transform: translateX(-50%);
 }
 .title-style-nine .title {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 72px;
    line-height: 1.22em;
    letter-spacing: -1px;
@@ -560,7 +560,7 @@ h6 {
    padding-bottom: 13px;
 }
 .title-style-ten .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 42px;
    line-height: 1.22em;
    letter-spacing: -1px;
@@ -594,7 +594,7 @@ h6 {
    margin-bottom: 0;
 }
 .title-style-twelve .title span {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-style: italic;
    text-decoration: underline;
    text-decoration-thickness: 5px;
@@ -642,7 +642,7 @@ h6 {
    background: #161616;
 }
 body .theme-btn-one {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 17px;
    color: #fff;
    padding: 0 42px;
@@ -671,7 +671,7 @@ body .theme-btn-one:hover {
    background: var(--red-one);
 }
 body .theme-btn-two {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 17px;
    color: var(--heading);
    padding: 0 40px;
@@ -687,7 +687,7 @@ body .theme-btn-two:hover {
    color: #fff;
 }
 body .theme-btn-three {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    transition: all 0.3s ease-in-out;
 }
@@ -708,7 +708,7 @@ body .theme-btn-three.white-vr:hover {
    text-decoration: underline;
 }
 body .theme-btn-four {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    color: #fff;
    padding: 0 28px;
@@ -724,7 +724,7 @@ body .theme-btn-four:hover {
    color: var(--red-one);
 }
 body .theme-btn-five {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #292929;
    padding-bottom: 3px;
    transition: all 0.3s ease-in-out;
@@ -746,7 +746,7 @@ body .theme-btn-five:hover:before {
    background: var(--red-two);
 }
 body .theme-btn-six {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: #fff;
    text-align: center;
@@ -760,7 +760,7 @@ body .theme-btn-six:hover {
    background: var(--heading);
 }
 body .theme-btn-seven {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 14px;
    letter-spacing: 2px;
    text-transform: uppercase;
@@ -793,7 +793,7 @@ body .theme-btn-eight:hover {
    color: #fff;
 }
 body .theme-btn-nine {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 15px;
    text-transform: uppercase;
    color: var(--heading);
@@ -830,7 +830,7 @@ body .theme-btn-ten:hover {
    color: var(--red-one);
 }
 body .theme-btn-eleven {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    color: var(--heading);
    padding: 0 40px;
@@ -846,7 +846,7 @@ body .theme-btn-eleven:hover {
    color: #fff;
 }
 body .theme-btn-twelve {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    background: var(--heading);
    color: #fff;
@@ -869,7 +869,7 @@ body .theme-btn-twelve.outline:hover {
    border-color: var(--red-one);
 }
 body .theme-btn-thirteen {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 17px;
    line-height: 60px;
    letter-spacing: -0.36px;
@@ -1015,7 +1015,7 @@ body .theme-btn-eighteen:hover:before {
 }
 /*^^^^^^^^^^^^^^^^^^^^^^^ Pagination ^^^^^^^^^^^^^^^^^^^^^^*/
 .page-pagination-one ul li {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    color: #3e3e3e;
    margin-right: 20px;
@@ -1079,7 +1079,7 @@ body .theme-btn-eighteen:hover:before {
 }
 
 .page-pagination-three ul li a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    width: 35px;
    line-height: 35px;
    border: 1px solid #e4e4e4;
@@ -1100,7 +1100,7 @@ body .theme-btn-eighteen:hover:before {
    border-right: 1px solid #ffb2c5;
 }
 .page-pagination-four ul li span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 17px;
    color: #000;
 }
@@ -1155,7 +1155,7 @@ body .theme-btn-eighteen:hover:before {
    margin-right: 60px;
 }
 .theme-menu-one .right-widget .login-btn span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    margin: 0 0 0 12px;
    transition: all 0.3s ease-in-out;
    color: var(--heading);
@@ -1164,7 +1164,7 @@ body .theme-btn-eighteen:hover:before {
    text-decoration: underline;
 }
 .theme-menu-one .right-widget .contact-fancy-btn {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: var(--heading);
    font-size: 16px;
    position: relative;
@@ -1272,7 +1272,7 @@ body .theme-btn-eighteen:hover:before {
    text-decoration: underline;
 }
 .theme-main-menu .right-widget .cart-group-wrapper .item-info .price {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    color: #000;
    letter-spacing: -1px;
@@ -1295,7 +1295,7 @@ body .theme-btn-eighteen:hover:before {
    color: #1f1f1f;
 }
 .theme-main-menu .right-widget .cart-group-wrapper .subtotal .total-price {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    letter-spacing: 0px;
    color: #000;
@@ -1304,7 +1304,7 @@ body .theme-btn-eighteen:hover:before {
    padding-bottom: 7px;
 }
 .theme-main-menu .right-widget .cart-group-wrapper .button-group a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    display: block;
    line-height: 43px;
    border: 1px solid #dbdbdb;
@@ -1397,7 +1397,7 @@ body .theme-btn-eighteen:hover:before {
    color: var(--red-one);
 }
 .theme-main-menu .mobile-content .address-block .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    margin-bottom: 15px;
 }
@@ -1464,7 +1464,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 0;
 }
 .theme-menu-two .right-widget .contact-btn {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    width: 160px;
    line-height: 44px;
    font-size: 17px;
@@ -1608,7 +1608,7 @@ body .theme-btn-eighteen:hover:before {
    border-bottom: 1px solid #ffffff;
 }
 .theme-menu-four .right-widget .login-btn span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    margin: 0 60px 0 12px;
    transition: all 0.3s ease-in-out;
    color: #fff;
@@ -1636,7 +1636,7 @@ body .theme-btn-eighteen:hover:before {
    z-index: 1;
 }
 .theme-menu-five .navbar .navbar-nav .nav-link {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-size: 20px;
    color: #fff;
    margin: 0 15px;
@@ -1667,7 +1667,7 @@ body .theme-btn-eighteen:hover:before {
    margin-right: 50px;
 }
 .theme-menu-six .right-widget .login-btn span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    margin: 0 0 0 12px;
    transition: all 0.3s ease-in-out;
    color: var(--heading);
@@ -1858,7 +1858,7 @@ body .theme-btn-eighteen:hover:before {
    color: var(--red-one);
 }
 .sidebar-nav .address-block .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 22px;
    padding-bottom: 14px;
    margin-bottom: 0;
@@ -2076,7 +2076,7 @@ body .theme-btn-eighteen:hover:before {
    padding-bottom: 60px;
 }
 .partner-slider-one p span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
 }
 .partner-slider-one-border .partner-slider-one {
    max-width: 1500px;
@@ -2168,7 +2168,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 45px 0 50px;
 }
 .vcamp-text-block-one .text-wrapper h6 {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 25px;
    padding: 65px 0 12px;
 }
@@ -2199,12 +2199,12 @@ body .theme-btn-eighteen:hover:before {
    padding-bottom: 16px;
 }
 .vcamp-text-block-one .quote-wrapper .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    margin-bottom: 0;
 }
 .vcamp-text-block-one .quote-wrapper .name span {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-weight: normal;
    font-size: 18px;
    color: #9c9c9c;
@@ -2304,10 +2304,10 @@ body .theme-btn-eighteen:hover:before {
 }
 .feedback-section-one .inner-content .name {
    font-size: 20px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
 }
 .feedback-section-one .inner-content .name span {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-size: 15px;
 }
 
@@ -2482,7 +2482,7 @@ body .theme-btn-eighteen:hover:before {
    right: 50px;
 }
 .blog-meta-one .tag {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    display: inline-block;
    line-height: 27px;
    border-radius: 20px;
@@ -2498,7 +2498,7 @@ body .theme-btn-eighteen:hover:before {
    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 .blog-meta-one .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 26px;
    line-height: 1.3em;
    color: var(--heading);
@@ -2509,12 +2509,12 @@ body .theme-btn-eighteen:hover:before {
    text-decoration: underline;
 }
 .blog-meta-one .post-info {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: var(--heading);
 }
 .blog-meta-one .post-info .date {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #aaaaaa;
 }
 .blog-meta-one .post-footer {
@@ -2541,7 +2541,7 @@ body .theme-btn-eighteen:hover:before {
    padding-bottom: 12px;
 }
 .contact-meta-one .help-text span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: var(--red-one);
 }
 .contact-meta-one .call-button {
@@ -2703,7 +2703,7 @@ body .theme-btn-eighteen:hover:before {
    border-radius: 50%;
 }
 .address-block-one .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 24px;
    padding: 20px 0 14px;
    margin-bottom: 0;
@@ -2851,7 +2851,7 @@ body .theme-btn-eighteen:hover:before {
    max-width: 152px;
 }
 .vcamp-footer-one .top-footer .footer-title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 24px;
    padding: 8px 0 20px 0;
    margin-bottom: 0;
@@ -2873,7 +2873,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 35px 0 15px;
 }
 .vcamp-footer-one .bottom-footer .footer-nav a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 15px;
    color: var(--heading);
    margin-right: 22px;
@@ -2997,7 +2997,7 @@ body .theme-btn-eighteen:hover:before {
    background: var(--red-one);
 }
 .hero-banner-two .button-group .callback-button {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: var(--heading);
 }
@@ -3127,7 +3127,7 @@ body .theme-btn-eighteen:hover:before {
    transform: translateY(0);
 }
 .feedback_slider_three .block-wrapper .overlay-content a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 22px;
    color: var(--heading);
    width: 100%;
@@ -3280,7 +3280,7 @@ body .theme-btn-eighteen:hover:before {
    bottom: 14px;
 }
 .feedback-section-four .feedback-wrapper .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    color: #1b1b1b;
    padding-left: 35px;
@@ -3289,7 +3289,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .feedback-section-four .feedback-wrapper .name span {
    font-size: 18px;
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #818181;
 }
 .feedback-section-four .feedback-wrapper .name:before {
@@ -3438,7 +3438,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 20px 0 50px;
 }
 .hero-banner-three .button-group .case-study-button {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: #fff;
 }
@@ -3511,12 +3511,12 @@ body .theme-btn-eighteen:hover:before {
    padding-bottom: 16px;
 }
 .vcamp-text-block-two .quote-wrapper .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    margin-bottom: 0;
 }
 .vcamp-text-block-two .quote-wrapper .name span {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-weight: normal;
    font-size: 18px;
    color: #9c9c9c;
@@ -3599,12 +3599,12 @@ body .theme-btn-eighteen:hover:before {
    margin-right: 25px;
 }
 .feedback_slider_five .block-wrapper .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: var(--heading);
    line-height: 25px;
 }
 .feedback_slider_five .block-wrapper .name span {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #c1c1c1;
    display: block;
    font-size: 16px;
@@ -3635,7 +3635,7 @@ body .theme-btn-eighteen:hover:before {
    margin: 30px 0 0;
 }
 .blog-meta-two .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 28px;
    line-height: 1.3em;
    color: var(--heading);
@@ -3820,7 +3820,7 @@ body .theme-btn-eighteen:hover:before {
    }
 }
 .hero_slider_two .hero-content .hero-heading {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 85px;
    line-height: 1.1em;
    color: #fff;
@@ -3885,7 +3885,7 @@ body .theme-btn-eighteen:hover:before {
    color: var(--red-two);
 }
 .vcamp-text-block-three .text-wrapper p {
-   font-family: "gorditalight";
+   font-family: "NunitoLight";
    font-size: 60px;
    line-height: 1.36em;
    color: #fff;
@@ -3896,7 +3896,7 @@ body .theme-btn-eighteen:hover:before {
    color: var(--red-two);
 }
 .vcamp-text-block-three .text-wrapper .name {
-   font-family: "gorditalight";
+   font-family: "NunitoLight";
    font-size: 24px;
    color: #fff;
    font-style: italic;
@@ -3933,7 +3933,7 @@ body .theme-btn-eighteen:hover:before {
    margin-bottom: 30px;
 }
 .vcamp-text-block-three .counter-block .main-count {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 58px;
    color: #fff;
    line-height: initial;
@@ -3991,13 +3991,13 @@ body .theme-btn-eighteen:hover:before {
    padding-left: 55px;
 }
 .vcamp-text-block-four .text-wrapper .title {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 68px;
    line-height: 1.17em;
    color: #fff;
 }
 .vcamp-text-block-four .text-wrapper p {
-   font-family: "gorditalight";
+   font-family: "NunitoLight";
    font-size: 22px;
    color: #fff;
    padding: 40px 0 34px;
@@ -4056,7 +4056,7 @@ body .theme-btn-eighteen:hover:before {
    margin-bottom: 0;
 }
 .case-block-one .hover-content .web {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 25px;
    color: #fff;
    text-decoration: underline;
@@ -4115,7 +4115,7 @@ body .theme-btn-eighteen:hover:before {
    border-radius: 0;
 }
 .accordion-style-one .accordion-button {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 24px;
    padding: 30px 0;
    box-shadow: none;
@@ -4136,7 +4136,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .accordion-style-one .accordion-button::after {
    content: "+";
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-size: 28px;
    background-image: none;
    width: auto;
@@ -4165,7 +4165,7 @@ body .theme-btn-eighteen:hover:before {
    padding-bottom: 46px;
 }
 .feedback_slider_six .feedback-wrapper .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    color: var(--heading);
    padding-left: 54px;
@@ -4173,7 +4173,7 @@ body .theme-btn-eighteen:hover:before {
    line-height: 1.55em;
 }
 .feedback_slider_six .feedback-wrapper .name span {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #818181;
 }
 .feedback_slider_six .feedback-wrapper .name:before {
@@ -4266,7 +4266,7 @@ body .theme-btn-eighteen:hover:before {
    z-index: 1;
 }
 .team-block-one .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 24px;
    color: #fff;
 }
@@ -4428,7 +4428,7 @@ body .theme-btn-eighteen:hover:before {
 .vcamp-footer-two .newsletter form button {
    position: absolute;
    font-size: 16px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    top: 8px;
    right: 8px;
    bottom: 8px;
@@ -4457,7 +4457,7 @@ body .theme-btn-eighteen:hover:before {
    margin-top: 45px;
 }
 .vcamp-footer-two .bottom-footer .footer-nav a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: var(--heading);
    margin-right: 25px;
@@ -4538,7 +4538,7 @@ body .theme-btn-eighteen:hover:before {
    animation-delay: 3s;
 }
 .hero-banner-five .hero-heading {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    line-height: 1.1em;
    padding: 38px 0 64px;
    margin-bottom: 0;
@@ -4673,7 +4673,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 20px 10px;
 }
 .fancy-banner-two .counter-block-two .main-count {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 60px;
 }
 /*^^^^^^^^^^^^^^^^^^^^^ Feedback Section Eight ^^^^^^^^^^^^^^^^^^^^^^^^*/
@@ -4709,7 +4709,7 @@ body .theme-btn-eighteen:hover:before {
    bottom: 14px;
 }
 .feedback-section-eight .feedback-wrapper .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    color: #1b1b1b;
    padding-left: 35px;
@@ -4718,7 +4718,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .feedback-section-eight .feedback-wrapper .name span {
    font-size: 18px;
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #818181;
 }
 .feedback-section-eight .feedback-wrapper .name:before {
@@ -4759,7 +4759,7 @@ body .theme-btn-eighteen:hover:before {
    transform: translateY(-5px);
 }
 .blog-meta-three .tag {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    display: inline-block;
    line-height: 27px;
    border-radius: 20px;
@@ -4775,7 +4775,7 @@ body .theme-btn-eighteen:hover:before {
    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 .blog-meta-three .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 24px;
    line-height: 1.3em;
    color: var(--heading);
@@ -4786,12 +4786,12 @@ body .theme-btn-eighteen:hover:before {
    text-decoration: underline;
 }
 .blog-meta-three .post-info {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: var(--heading);
 }
 .blog-meta-three .post-info .date {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #aaaaaa;
 }
 .blog-meta-three .post-footer {
@@ -4859,7 +4859,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 140px 0;
 }
 .fancy-banner-four [class*="theme-btn-"] {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    width: 210px;
    line-height: 60px;
    font-size: 20px;
@@ -4892,7 +4892,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .inside-hero-two .page-title {
    font-size: 72px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #fff;
 }
 .inside-hero-two p {
@@ -5052,7 +5052,7 @@ body .theme-btn-eighteen:hover:before {
    padding-bottom: 10px;
 }
 .partner-section-three .info-text span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
 }
 /*^^^^^^^^^^^^^^^^^^^^^ Feedback Section Nine ^^^^^^^^^^^^^^^^^^^^^^^^*/
 .feedback-section-nine .bg-wrapper {
@@ -5089,7 +5089,7 @@ body .theme-btn-eighteen:hover:before {
 }
 /*^^^^^^^^^^^^^^^^^^^^^ Counter Section Three ^^^^^^^^^^^^^^^^^^^^^^^^*/
 .counter-block-three .main-count {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 58px;
    color: var(--heading);
    line-height: initial;
@@ -5177,7 +5177,7 @@ body .theme-btn-eighteen:hover:before {
    transform: translateY(0);
 }
 .case-block-three .overlay-content a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 22px;
    color: var(--heading);
    width: 100%;
@@ -5275,10 +5275,10 @@ body .theme-btn-eighteen:hover:before {
 }
 .case-block-four .text-wrapper .name {
    font-size: 20px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
 }
 .case-block-four .text-wrapper .name span {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-size: 15px;
 }
 .case-block-four .text-wrapper .more {
@@ -5512,7 +5512,7 @@ body .theme-btn-eighteen:hover:before {
    border: none;
 }
 .pricing-nav-one .nav-item .nav-link {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    line-height: 61px;
    border: 2px solid #000;
@@ -5550,7 +5550,7 @@ body .theme-btn-eighteen:hover:before {
    right: -87px;
 }
 .pricing-table-area-one .pr-table-wrapper .pack-name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 28px;
    color: #000;
 }
@@ -5565,7 +5565,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .pricing-table-area-one .pr-table-wrapper .price {
    font-size: 40px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    padding: 25px 20px 0 0;
 }
 .pricing-table-area-one .pr-table-wrapper .price sup {
@@ -5601,7 +5601,7 @@ body .theme-btn-eighteen:hover:before {
 .pricing-table-area-one .pr-table-wrapper .trial-button {
    display: block;
    font-size: 16px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
    line-height: 52px;
    border: 2px solid #000;
@@ -5705,7 +5705,7 @@ body .theme-btn-eighteen:hover:before {
 }
 /*^^^^^^^^^^^^^^^^^^^^^ Vcamp Text Block Six ^^^^^^^^^^^^^^^^^^^^^^^^*/
 .accordion-style-two .accordion-tag {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 15px;
    letter-spacing: 1.5px;
    text-transform: uppercase;
@@ -5721,7 +5721,7 @@ body .theme-btn-eighteen:hover:before {
    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
 }
 .accordion-style-two .accordion-button {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    min-height: 1.75em;
    padding: 34px 10px 34px 0;
@@ -5809,7 +5809,7 @@ body .theme-btn-eighteen:hover:before {
    line-height: 34px;
 }
 .card-style-seven p span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    text-decoration: underline;
    display: inline-block;
 }
@@ -5844,7 +5844,7 @@ body .theme-btn-eighteen:hover:before {
    margin-bottom: 0;
 }
 .fancy-banner-seven p a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    text-decoration: underline;
    color: #000;
    transition: all 0.3s ease-in-out;
@@ -5980,13 +5980,13 @@ body .theme-btn-eighteen:hover:before {
    margin: 23px 0 52px;
 }
 .testimonial-block-two .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    color: var(--heading);
    line-height: 28px;
 }
 .testimonial-block-two .name span {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #c1c1c1;
    display: block;
    font-size: 16px;
@@ -6015,7 +6015,7 @@ body .theme-btn-eighteen:hover:before {
    border-radius: 9px;
 }
 .blog-meta-four .tag {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    display: inline-block;
    line-height: 27px;
    border-radius: 20px;
@@ -6030,17 +6030,17 @@ body .theme-btn-eighteen:hover:before {
    bottom: 20px;
 }
 .blog-meta-four .post-info {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: var(--heading);
    margin-top: 23px;
 }
 .blog-meta-four .post-info .date {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #aaaaaa;
 }
 .blog-meta-four .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 28px;
    line-height: 1.35em;
    color: var(--heading);
@@ -6110,7 +6110,7 @@ body .theme-btn-eighteen:hover:before {
    margin: 20px 0 15px;
 }
 .blog-sidebar .sidebar-banner-add .banner-content a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 14px;
    color: #fff;
    width: 140px;
@@ -6152,7 +6152,7 @@ body .theme-btn-eighteen:hover:before {
    border-radius: 9px;
 }
 .blog-meta-five .tag {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    display: inline-block;
    line-height: 27px;
    border-radius: 15px;
@@ -6169,7 +6169,7 @@ body .theme-btn-eighteen:hover:before {
    bottom: 20px;
 }
 .blog-meta-five .post-info {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: var(--heading);
    margin-top: 32px;
@@ -6178,11 +6178,11 @@ body .theme-btn-eighteen:hover:before {
    margin-top: 23px;
 }
 .blog-meta-five .post-info .date {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #aaaaaa;
 }
 .blog-meta-five .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 32px;
    line-height: 1.3em;
    width: 71%;
@@ -6237,14 +6237,14 @@ body .theme-btn-eighteen:hover:before {
    font-size: 16px;
 }
 .blog-pubish-date a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
 }
 .blog-pubish-date a:hover {
    text-decoration: underline;
 }
 .blog-heading-one {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 52px;
    line-height: 1.44em;
    margin-bottom: 0;
@@ -6255,7 +6255,7 @@ body .theme-btn-eighteen:hover:before {
    color: #000;
 }
 .blog-breadcrumb .breadcrumb-item.active {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
 }
 .blog-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
    content: "\f285";
@@ -6285,14 +6285,14 @@ body .theme-btn-eighteen:hover:before {
    letter-spacing: -0.5px;
 }
 .blog-details-one .blog-details-content h2 {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 36px;
    padding-top: 10px;
    letter-spacing: -1px;
    margin-bottom: 20px;
 }
 .blog-details-one .blog-details-content .tags li:first-child {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
    padding-right: 5px;
 }
@@ -6305,7 +6305,7 @@ body .theme-btn-eighteen:hover:before {
    text-decoration: underline;
 }
 .blog-details-one .blog-details-content .share-icon li:first-child {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
    font-size: 16px;
 }
@@ -6329,7 +6329,7 @@ body .theme-btn-eighteen:hover:before {
    padding-top: 25px;
 }
 .blog-details-one .blog-inner-title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 42px;
    letter-spacing: -1px;
 }
@@ -6347,7 +6347,7 @@ body .theme-btn-eighteen:hover:before {
    position: relative;
 }
 .blog-comment-area .comment .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    letter-spacing: -1px;
 }
@@ -6361,7 +6361,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 12px 50px 0 0;
 }
 .blog-comment-area .comment .reply-btn {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 13px;
    color: #fff;
    text-transform: uppercase;
@@ -6469,7 +6469,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 215px 0 140px;
 }
 .blog-heading-two {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 61px;
    line-height: 1.22em;
    margin-bottom: 34px;
@@ -6615,7 +6615,7 @@ body .theme-btn-eighteen:hover:before {
    padding-left: 30px;
 }
 .address-block-three .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 28px;
    padding: 0 0 17px;
    margin-bottom: 0;
@@ -6745,7 +6745,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 0 15px 15px;
 }
 .user-data-page .illustration-wrapper .bio {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 24px;
    color: #000;
    display: block;
@@ -6762,7 +6762,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .user-data-page .go-back-button {
    font-size: 15px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
 }
 .user-data-page .go-back-button:hover {
@@ -6975,7 +6975,7 @@ body .theme-btn-eighteen:hover:before {
    width: 185px;
    background: #151515;
    color: #fff;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    border-radius: 10px;
    position: absolute;
    top: 6px;
@@ -7152,7 +7152,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .page-scroll-element-one .scroll-bar span {
    position: absolute;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    text-transform: uppercase;
    letter-spacing: 2px;
    font-size: 14px;
@@ -7169,7 +7169,7 @@ body .theme-btn-eighteen:hover:before {
    transform: rotate(-90deg) translate(0, 0%);
 }
 .page-scroll-element-one .social-elemnet li {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
    margin: 0 2px;
 }
@@ -7211,7 +7211,7 @@ body .theme-btn-eighteen:hover:before {
    }
 }
 .page-scroll-element-one .section-no {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    color: #000;
    transform: rotate(-90deg);
@@ -7263,7 +7263,7 @@ body .theme-btn-eighteen:hover:before {
    color: #fff;
 }
 .hero-banner-seven .title {
-   font-family: "gorditablack";
+   font-family: "Nunito";
    color: #fff;
    font-size: 145px;
    text-align: center;
@@ -7309,7 +7309,7 @@ body .theme-btn-eighteen:hover:before {
    height: 265px;
 }
 .card-style-nine h3 {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 36px;
    line-height: 1.33em;
    letter-spacing: 0px;
@@ -7322,7 +7322,7 @@ body .theme-btn-eighteen:hover:before {
    color: #454545;
 }
 .vcamp-text-block-seven .text-wrapper .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    padding-left: 32px;
    position: relative;
@@ -7330,7 +7330,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .vcamp-text-block-seven .text-wrapper .name span {
    font-size: 16px;
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #b9b9b9;
 }
 .vcamp-text-block-seven .text-wrapper .name:before {
@@ -7356,7 +7356,7 @@ body .theme-btn-eighteen:hover:before {
    padding-bottom: 20px;
 }
 .vcamp-text-block-eight .text-wrapper h2 {
-   font-family: "gorditablack";
+   font-family: "Nunito";
    font-size: 82px;
    line-height: 1.19em;
    letter-spacing: -1px;
@@ -7374,7 +7374,7 @@ body .theme-btn-eighteen:hover:before {
    z-index: 1;
 }
 .vcamp-text-block-nine .text-wrapper h2 {
-   font-family: "gorditablack";
+   font-family: "Nunito";
    font-size: 82px;
    line-height: 1.13em;
    letter-spacing: -1px;
@@ -7402,7 +7402,7 @@ body .theme-btn-eighteen:hover:before {
    animation: moveUp 30s alternate infinite;
 }
 .vcamp-text-block-ten .city-list li {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 100px;
    line-height: 1.3em;
    letter-spacing: -2px;
@@ -7414,7 +7414,7 @@ body .theme-btn-eighteen:hover:before {
    margin-top: 55px;
 }
 .team-block-three .name {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 20px;
    text-transform: uppercase;
    letter-spacing: 2px;
@@ -7462,7 +7462,7 @@ body .theme-btn-eighteen:hover:before {
    background: rgba(255, 255, 255, 0.1);
 }
 .blog-section-six .blog-meta-three .title {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    font-size: 36px;
    color: #fff;
    line-height: 1.46em;
@@ -7485,7 +7485,7 @@ body .theme-btn-eighteen:hover:before {
    transform: rotate(-90deg) translate(0, 0);
 }
 .hero-banner-eight .social-elemnet li {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
    margin: 0 5px;
 }
@@ -7520,7 +7520,7 @@ body .theme-btn-eighteen:hover:before {
    max-width: 610px;
 }
 .hero-banner-eight .hero-heading {
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    line-height: 1.1em;
    letter-spacing: -1px;
 }
@@ -7635,7 +7635,7 @@ body .theme-btn-eighteen:hover:before {
    top: 1px;
 }
 .vcamp-text-block-twelve .text-wrapper ul li span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
    display: inline-block;
    position: relative;
@@ -7716,7 +7716,7 @@ body .theme-btn-eighteen:hover:before {
    transform: rotate(-90deg) translate(0, 0);
 }
 .hero-banner-six .social-elemnet li {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
    margin: 0 5px;
 }
@@ -7744,7 +7744,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .hero-banner-six .scroll-bar span {
    position: absolute;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    text-transform: uppercase;
    letter-spacing: 2px;
    font-size: 14px;
@@ -7778,7 +7778,7 @@ body .theme-btn-eighteen:hover:before {
    transition: all 1.3s ease-in-out;
 }
 .hero-banner-six .section-no {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    color: #000;
    transform: rotate(-90deg);
@@ -7864,7 +7864,7 @@ body .theme-btn-eighteen:hover:before {
    line-height: initial;
 }
 .shop-new-collection-section .banner-text-meta h3 {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 30px;
    letter-spacing: 2px;
    text-transform: uppercase;
@@ -7890,7 +7890,7 @@ body .theme-btn-eighteen:hover:before {
    height: auto;
 }
 .product-block-two .img-holder .tag-one {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    text-transform: uppercase;
    color: #fff;
    font-size: 14px;
@@ -8060,7 +8060,7 @@ body .theme-btn-eighteen:hover:before {
    text-decoration: underline;
 }
 .product-block-three .img-holder .tag-one {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    text-transform: uppercase;
    color: #fff;
    font-size: 14px;
@@ -8099,7 +8099,7 @@ body .theme-btn-eighteen:hover:before {
    transform: rotate(-90deg) translate(0, 0);
 }
 .page-scroll-element-two .social-elemnet li {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #fff;
    margin: 0 5px;
 }
@@ -8131,7 +8131,7 @@ body .theme-btn-eighteen:hover:before {
    height: 100px;
    text-align: center;
    line-height: 100px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    letter-spacing: 3px;
    font-size: 20px;
    color: #fff;
@@ -8184,7 +8184,7 @@ body .theme-btn-eighteen:hover:before {
    margin-bottom: 20px;
 }
 .spl-section-two .main-wrapper .product-info .label-title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    letter-spacing: 5px;
    text-transform: uppercase;
@@ -8270,7 +8270,7 @@ body .theme-btn-eighteen:hover:before {
    line-height: 53px;
    border: 1px solid #ffd085;
    text-align: center;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 15px;
    text-transform: uppercase;
    letter-spacing: 2px;
@@ -8299,7 +8299,7 @@ body .theme-btn-eighteen:hover:before {
    margin: 0 20px 0 55px;
 }
 .spl-section-two .text-holder .add-cart-btn {
-   font-family: "gorditalight";
+   font-family: "NunitoLight";
    font-size: 42px;
    color: #fff;
 }
@@ -8359,7 +8359,7 @@ body .theme-btn-eighteen:hover:before {
    color: #949494;
 }
 .breadcrumb-style-one .breadcrumb-item.active {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
 }
 .breadcrumb-style-one .breadcrumb-item + .breadcrumb-item::before {
@@ -8370,7 +8370,7 @@ body .theme-btn-eighteen:hover:before {
    text-decoration: underline;
 }
 .inside-hero-nine .share-dropdown .dropdown-toggle {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 17px;
    color: #000;
 }
@@ -8496,7 +8496,7 @@ body .theme-btn-eighteen:hover:before {
    background: transparent;
 }
 .shop-filter-accordion .accordion-button {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 22px;
    padding: 32px 40px;
    box-shadow: none;
@@ -8518,7 +8518,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .shop-filter-accordion .accordion-button::after {
    content: "+";
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-size: 28px;
    background-image: none;
    width: auto;
@@ -8667,7 +8667,7 @@ body .theme-btn-eighteen:hover:before {
    opacity: 1;
 }
 .shop-filter-sidebar .size-custome-input li label {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    position: relative;
    width: 32px;
    height: 32px;
@@ -8795,7 +8795,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .product-details-one .product-info .stock-tag {
    display: inline-block;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 14px;
    text-transform: uppercase;
    letter-spacing: 1px;
@@ -8805,7 +8805,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 0 13px;
 }
 .product-details-one .product-info .product-name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 42px;
    margin: 30px 0 10px;
 }
@@ -8826,7 +8826,7 @@ body .theme-btn-eighteen:hover:before {
    text-decoration: underline;
 }
 .product-details-one .product-info .price {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 28px;
    letter-spacing: -1px;
    color: #000;
@@ -8856,7 +8856,7 @@ body .theme-btn-eighteen:hover:before {
    top: 0;
 }
 .product-details-one .product-info .customize-order h6 {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    margin-bottom: 25px;
 }
@@ -8966,7 +8966,7 @@ body .theme-btn-eighteen:hover:before {
    border-bottom: 1px solid #ebebeb;
 }
 .product-details-one .product-review-tab .nav-tabs .nav-link {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    text-transform: uppercase;
    color: #000;
@@ -8996,7 +8996,7 @@ body .theme-btn-eighteen:hover:before {
    margin-right: 0;
 }
 .product-details-one .product-review-tab .tab-content h5 {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    letter-spacing: -1px;
    margin-bottom: 18px;
@@ -9036,7 +9036,7 @@ body .theme-btn-eighteen:hover:before {
    position: relative;
 }
 .product-details-one .user-comment-area .user-comment-data .name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    margin-bottom: 4px;
 }
@@ -9062,7 +9062,7 @@ body .theme-btn-eighteen:hover:before {
    transform: rotate(360deg);
 }
 .card-style-ten h4 {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 24px;
    line-height: 1.37em;
    letter-spacing: -1px;
@@ -9076,7 +9076,7 @@ body .theme-btn-eighteen:hover:before {
    margin: 0;
 }
 .cart-list-form .table th {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 15px;
    letter-spacing: 2px;
    border: none;
@@ -9118,7 +9118,7 @@ body .theme-btn-eighteen:hover:before {
    text-align: left;
 }
 .cart-list-form .table .product-info .product-name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    letter-spacing: -0.5px;
    font-size: 20px;
    color: #1f1f1f;
@@ -9129,7 +9129,7 @@ body .theme-btn-eighteen:hover:before {
    padding-bottom: 6px;
 }
 .cart-list-form .table .product-info ul li {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    display: inline-block;
    font-size: 15px;
    color: #404040;
@@ -9220,7 +9220,7 @@ body .theme-btn-eighteen:hover:before {
    color: rgba(0, 0, 0, 0.8);
 }
 .checkout-toggle-area p button {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    letter-spacing: 0px;
    color: #1a1a1a;
@@ -9260,7 +9260,7 @@ body .theme-btn-eighteen:hover:before {
    padding-top: 30px;
 }
 .checkout-form .main-title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 24px;
    letter-spacing: -1px;
    padding-bottom: 55px;
@@ -9279,15 +9279,15 @@ body .theme-btn-eighteen:hover:before {
 .checkout-form ::placeholder {
    color: #1a1a1a;
    opacity: 1;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
 }
 .checkout-form :-ms-input-placeholder {
    color: #1a1a1a;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
 }
 .checkout-form ::-ms-input-placeholder {
    color: #1a1a1a;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
 }
 .checkout-form .single-input-wrapper:focus {
    border-bottom-color: #545454;
@@ -9333,7 +9333,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .checkout-form .checkbox-list li label {
    position: relative;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 15px;
    letter-spacing: 0px;
    line-height: 15px;
@@ -9370,7 +9370,7 @@ body .theme-btn-eighteen:hover:before {
    margin-top: -24px;
 }
 .checkout-form .other-note-area p {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 15px;
    color: #1a1a1a;
    margin-bottom: 6px;
@@ -9390,7 +9390,7 @@ body .theme-btn-eighteen:hover:before {
    width: 100%;
 }
 .checkout-form .order-confirm-sheet .order-review .product-review tbody th span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: #242424;
    font-weight: normal;
@@ -9434,7 +9434,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .checkout-form .order-confirm-sheet .order-review .payment-list li label {
    position: relative;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    line-height: 15px;
    color: #1a1a1a;
@@ -9549,7 +9549,7 @@ body .theme-btn-eighteen:hover:before {
    transform: rotate(-90deg) translate(0, 0);
 }
 .hero-banner-nine .social-elemnet li {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #fff;
    margin: 0 5px;
 }
@@ -9577,7 +9577,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .hero-banner-nine .scroll-bar span {
    position: absolute;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    text-transform: uppercase;
    letter-spacing: 2px;
    font-size: 14px;
@@ -9643,7 +9643,7 @@ body .theme-btn-eighteen:hover:before {
    animation-delay: 3s;
 }
 .hero-banner-nine .section-no {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    color: #fff;
    letter-spacing: 3px;
@@ -9691,7 +9691,7 @@ body .theme-btn-eighteen:hover:before {
    transition: all 0.3s ease-in-out;
 }
 .hero-banner-ten .button-group .btn-one {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #fff;
    font-size: 17px;
    letter-spacing: -0.3px;
@@ -9714,7 +9714,7 @@ body .theme-btn-eighteen:hover:before {
    background: #fff;
 }
 .form-style-four h3 {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 38px;
    line-height: 1.26em;
    letter-spacing: -1px;
@@ -9825,7 +9825,7 @@ body .theme-btn-eighteen:hover:before {
    background: transparent;
 }
 .subscribe-section-one .subscribe-form-one form button {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    position: absolute;
    width: 135px;
    right: 0;
@@ -9889,7 +9889,7 @@ body .theme-btn-eighteen:hover:before {
 .subscribe-section-one .subscribe-form-two form button {
    position: absolute;
    font-size: 16px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    top: 8px;
    right: 8px;
    bottom: 8px;
@@ -9978,7 +9978,7 @@ body .theme-btn-eighteen:hover:before {
 .subscribe-section-three .subscribe-form form button {
    position: absolute;
    font-size: 16px;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    top: 8px;
    right: 8px;
    bottom: 8px;
@@ -10040,7 +10040,7 @@ body .theme-btn-eighteen:hover:before {
    transition: all 0.3s ease-in-out;
 }
 .case-block-five .text .tag {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 12px;
    text-transform: uppercase;
    letter-spacing: 4px;
@@ -10315,7 +10315,7 @@ body .theme-btn-eighteen:hover:before {
    border-radius: 0;
 }
 .accordion-style-four .accordion-button {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    line-height: 1.4em;
    letter-spacing: -0.5px;
@@ -10341,7 +10341,7 @@ body .theme-btn-eighteen:hover:before {
    position: absolute;
    left: 0;
    top: 19px;
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-size: 28px;
    background-image: none;
    width: auto;
@@ -10352,7 +10352,7 @@ body .theme-btn-eighteen:hover:before {
    color: var(--red-one);
 }
 .faq-section-three .request-faq h2 {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 36px;
    margin-bottom: 25px;
 }
@@ -10512,7 +10512,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .fancy-banner-eight form button {
    position: absolute;
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    width: 200px;
    top: 8px;
    right: 8px;
@@ -10598,14 +10598,14 @@ body .theme-btn-eighteen:hover:before {
 }
 /*^^^^^^^^^^^^^^^^^^^^^ Vcamp Feature Section Thirteen ^^^^^^^^^^^^^^^^^^^^^^^^*/
 .card-style-twelve .num {
-   font-family: "gorditalight";
+   font-family: "NunitoLight";
    font-size: 60px;
    color: #e1e1e1;
    line-height: initial;
 }
 .card-style-twelve h4 {
    font-size: 20px;
-   font-family: "gorditabold";
+   font-family: "NunitoBold";
    margin: 14px 0 25px;
 }
 /*^^^^^^^^^^^^^^^^^^^^^ Theme Hero Banner Eleven ^^^^^^^^^^^^^^^^^^^^^^^^*/
@@ -10806,14 +10806,14 @@ body .theme-btn-eighteen:hover:before {
    margin-top: 84px;
 }
 .vcamp-text-block-sixteen .quote-wrapper p {
-   font-family: "gorditalight";
+   font-family: "NunitoLight";
    font-size: 32px;
    line-height: 1.68em;
    color: rgba(255, 255, 255, 0.7);
    margin-bottom: 65px;
 }
 .vcamp-text-block-sixteen .quote-wrapper p i {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #fff;
    display: inline-block;
    text-decoration: underline;
@@ -10869,7 +10869,7 @@ body .theme-btn-eighteen:hover:before {
    margin-bottom: 15px;
 }
 .card-style-thirteen .title-wrapper p {
-   font-family: "gorditalight";
+   font-family: "NunitoLight";
    font-size: 24px;
    color: rgba(255, 255, 255, 0.5);
 }
@@ -10961,7 +10961,7 @@ body .theme-btn-eighteen:hover:before {
    text-decoration: underline;
 }
 .portfolio-gallery-two .gallery-item .arrow {
-   font-family: "gorditalight";
+   font-family: "NunitoLight";
    position: absolute;
    bottom: 45px;
    right: 50px;
@@ -11087,7 +11087,7 @@ body .theme-btn-eighteen:hover:before {
    }
 }
 .vcamp-footer-five .bottom-footer .social-site a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: #fff;
    margin-left: 8px;
@@ -11463,7 +11463,7 @@ body .theme-btn-eighteen:hover:before {
    margin-bottom: 4px;
 }
 .portfolio-gallery-four .img-holder .caption .pj-title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 22px;
    letter-spacing: -0.5px;
    color: #fff;
@@ -11800,7 +11800,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 60px 65px 100px 85px;
 }
 .portfolio-gallery-seven .main-gallery-wrapper .title2 {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 36px;
 }
 /*^^^^^^^^^^^^^^^^^^^^^ Portfolio Gallery Eight ^^^^^^^^^^^^^^^^^^^^^^^^*/
@@ -11885,7 +11885,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 0 32px;
 }
 .pr-details-one .pt-title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 13px;
    text-transform: uppercase;
    color: rgba(0, 0, 0, 0.3);
@@ -11902,7 +11902,7 @@ body .theme-btn-eighteen:hover:before {
    text-transform: uppercase;
 }
 .pr-pagination-one .pr-name {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 22px;
    color: #1a1a1a;
    margin-top: 4px;
@@ -12039,7 +12039,7 @@ body .theme-btn-eighteen:hover:before {
    top: 5px;
 }
 .hero-banner-twelve .feature-project .ft-title a {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 24px;
    color: #000;
    margin: 15px 0 8px;
@@ -12048,7 +12048,7 @@ body .theme-btn-eighteen:hover:before {
    text-decoration: underline;
 }
 .hero-banner-twelve .feature-project .exp-btn {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 18px;
    color: var(--orange-one);
    text-decoration: underline;
@@ -12349,7 +12349,7 @@ body .theme-btn-eighteen:hover:before {
    line-height: 32px;
 }
 .card-style-fifteen p span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
 }
 .card-style-fifteen .arrow {
@@ -12466,7 +12466,7 @@ body .theme-btn-eighteen:hover:before {
 }
 .accordion-style-five .accordion-button::after {
    content: "+";
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    font-size: 28px;
    background-image: none;
    width: auto;
@@ -12516,7 +12516,7 @@ body .theme-btn-eighteen:hover:before {
    color: #fff;
 }
 .testimonial-block-five h6 span {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: rgba(255, 255, 255, 0.6);
 }
 .feedback-section-fourteen .feedback_slider_nine .slick-dots {
@@ -12582,7 +12582,7 @@ body .theme-btn-eighteen:hover:before {
    padding: 35px 5px 25px;
 }
 .team-block-five .text h6 {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 20px;
    margin-bottom: 5px;
    transition: all 0.3s ease-in-out;
@@ -12603,7 +12603,7 @@ body .theme-btn-eighteen:hover:before {
 }
 /*^^^^^^^^^^^^^^^^^^^^^ Blog Section Seven ^^^^^^^^^^^^^^^^^^^^^^^^*/
 .blog-meta-six .tag {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    display: inline-block;
    line-height: 27px;
    letter-spacing: 2px;
@@ -12617,17 +12617,17 @@ body .theme-btn-eighteen:hover:before {
    bottom: 20px;
 }
 .blog-meta-six .post-info {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 16px;
    color: var(--heading);
    margin-top: 32px;
 }
 .blog-meta-six .post-info .date {
-   font-family: "gorditaregular";
+   font-family: "NunitoRegular";
    color: #aaaaaa;
 }
 .blog-meta-six .title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 32px;
    line-height: 1.28em;
    color: var(--heading);
@@ -12740,7 +12740,7 @@ body .theme-btn-eighteen:hover:before {
    margin-bottom: 25px;
 }
 .vcamp-footer-seven .address .email {
-   font-family: "gorditalight";
+   font-family: "NunitoLight";
    font-size: 32px;
    color: #fff;
    text-decoration: underline;
@@ -12852,7 +12852,7 @@ body .theme-btn-eighteen:hover:before {
    text-transform: uppercase;
 }
 .card-style-sixteen .card-title {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    font-size: 24px;
    color: var(--heading);
 }
@@ -12871,7 +12871,7 @@ body .theme-btn-eighteen:hover:before {
    line-height: 32px;
 }
 .card-style-sixteen p span {
-   font-family: "gorditamedium";
+   font-family: "NunitoMedium";
    color: #000;
 }
 .card-style-sixteen .arrow {

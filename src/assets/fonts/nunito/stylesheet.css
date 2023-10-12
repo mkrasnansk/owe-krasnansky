@@ -1,0 +1,90 @@
+@font-face {
+    font-family: 'NunitoLight';
+    src: url('Nunito-Light.ttf');
+    src: local('Nunito Light'), local('Nunito-Light'),
+        url('Nunito-Light.ttf?#iefix') format('embedded-opentype'),
+        url('Nunito-Light.ttf') format('ttf'),
+        url('Nunito-Light.ttf') format('ttf'),
+        url('Nunito-Light.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('Nunito-Light.ttf');
+    src: local('Nunito Light'), local('Nunito-Light'),
+        url('Nunito-Light.ttf?#iefix') format('embedded-opentype'),
+        url('Nunito-Light.ttf') format('ttf'),
+        url('Nunito-Light.ttf') format('ttf'),
+        url('Nunito-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'NunitoRegular';
+    src: url('Nunito-Regular.ttf');
+    src: local('Nunito Regular'), local('Nunito-Regular'),
+        url('Nunito-Regular.ttf?#iefix') format('embedded-opentype'),
+        url('Nunito-Regular.ttf') format('ttf'),
+        url('Nunito-Regular.ttf') format('ttf'),
+        url('Nunito-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'NunitoMedium';
+    src: url('Nunito-Medium.ttf');
+    src: local('Nunito Medium'), local('Nunito-Medium'),
+        url('Nunito-Medium.ttf?#iefix') format('embedded-opentype'),
+        url('Nunito-Medium.ttf') format('ttf'),
+        url('Nunito-Medium.ttf') format('ttf'),
+        url('Nunito-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'NunitoSemiBold';
+    src: url('Nunito-SemiBold.ttf');
+    src: local('Nunito SemiBold'), local('Nunito-SemiBold'),
+        url('Nunito-SemiBold.ttf?#iefix') format('embedded-opentype'),
+        url('Nunito-SemiBold.ttf') format('ttf'),
+        url('Nunito-SemiBold.ttf') format('ttf'),
+        url('Nunito-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'NunitoBold';
+    src: url('Nunito-Bold.ttf');
+    src: local('Nunito Bold'), local('Nunito-Bold'),
+        url('Nunito-Bold.ttf?#iefix') format('embedded-opentype'),
+        url('Nunito-Bold.ttf') format('ttf'),
+        url('Nunito-Bold.ttf') format('ttf'),
+        url('Nunito-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'NunitoBlack';
+    src: url('Nunito-Black.ttf');
+    src: local('Nunito Black'), local('Nunito-Black'),
+        url('Nunito-Black.ttf?#iefix') format('embedded-opentype'),
+        url('Nunito-Black.ttf') format('ttf'),
+        url('Nunito-Black.ttf') format('ttf'),
+        url('Nunito-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+
+

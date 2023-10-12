@@ -2,89 +2,79 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import MobileMenuContent from "../common/header/mega-menu/MobileMenuContent";
 import ScrollspyNav from "react-scrollspy-nav";
+import { useDispatch, useSelector } from "react-redux";
+import { changeLanguage } from "../../redux/features/language-slice";
 
 const Header = () => {
-  const [navbar, setNavbar] = useState(false);
+	const [navbar, setNavbar] = useState(false);
 
-  const changeBackground = () => {
-    if (window.scrollY >= 95) {
-      setNavbar(true);
-    } else {
-      setNavbar(false);
-    }
-  };
+	const language = useSelector((state) => state.language.value);
+	const dispatch = useDispatch();
+	const changeBackground = () => {
+		if (window.scrollY >= 95) {
+			setNavbar(true);
+		} else {
+			setNavbar(false);
+		}
+	};
+	const handleChangeLanguage = () => {
+		let newLanguage = language === "eng" ? "sk" : "eng";
+		dispatch(changeLanguage(newLanguage));
+	};
 
-  window.addEventListener("scroll", changeBackground);
+	window.addEventListener("scroll", changeBackground);
 
-  const menuContent = [
-    { itemName: "About us", hrefId: "#about" },
-    { itemName: "Join us", hrefId: "#join-us" },
-    { itemName: "Gallery", hrefId: "#gallery" },
-    { itemName: "Contact", hrefId: "#contact" },
-  ];
+	const menuContent = [
+		{ itemName: "About us", hrefId: "#about" },
+		{ itemName: "Join us", hrefId: "#join-us" },
+		{ itemName: "Gallery", hrefId: "#gallery" },
+		{ itemName: "Contact", hrefId: "#contact" },
+	];
 
-  return (
-    <header
-      className={`theme-main-menu sticky-menu theme-menu-five ${
-        navbar ? "fixed" : ""
-      } `}
-    >
-      <div className="inner-content">
-        <div className="d-flex align-items-center justify-content-lg-center justify-content-between">
-          <div className="logo">
-            <Link to="/">
-              <img
-                src={require("../../assets/images/svg/logolike.svg").default}
-                alt="brand"
-              />
-            </Link>
-          </div>
-          {/* End .logo */}
+	return (
+		<header className={`theme-main-menu sticky-menu theme-menu-five ${navbar ? "fixed" : ""} `}>
+			<div className="inner-content">
+				<div className="d-flex align-items-center justify-content-lg-center justify-content-between">
+					<button className="d-none d-lg-block theme-btn-twelve ripple-btn position-absolute start-0" onClick={handleChangeLanguage}>
+						{language === "eng" ? "ENG" : "SVK"}
+					</button>
+					<div className="logo">
+						<Link to="/">
+							<img src={require("../../assets/images/svg/logolike.svg").default} alt="brand" />
+						</Link>
+					</div>
+					{/* End .logo */}
 
-          <nav className="navbar navbar-expand-lg">
-            <button
-              className="navbar-toggler"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#navbarNav"
-              aria-controls="navbarNav"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span></span>
-            </button>
-            <div className="collapse navbar-collapse dark-style" id="navbarNav">
-              <ScrollspyNav
-                scrollTargetIds={["about", "join-us", "gallery", "contact"]}
-                offset={0}
-                activeNavClass="active"
-                scrollDuration="100"
-                headerBackground="true"
-              >
-                <ul className="navbar-nav">
-                  {menuContent.map((list, i) => (
-                    <li className="nav-item" key={i}>
-                      <a className="nav-link" href={list.hrefId}>
-                        {list.itemName}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </ScrollspyNav>
+					<nav className="navbar navbar-expand-lg">
+						<button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+							<span></span>
+						</button>
+						<div className="collapse navbar-collapse dark-style" id="navbarNav">
+							<ScrollspyNav scrollTargetIds={["about", "join-us", "gallery", "contact"]} offset={0} activeNavClass="active" scrollDuration="100" headerBackground="true">
+								<ul className="navbar-nav">
+									{menuContent.map((list, i) => (
+										<li className="nav-item" key={i}>
+											<a className="nav-link" href={list.hrefId}>
+												{list.itemName}
+											</a>
+										</li>
+									))}
+								</ul>
+							</ScrollspyNav>
 
-              {/* End .navbar-nav */}
+							{/* End .navbar-nav */}
 
-              <div className="mobile-content d-block d-lg-none">
-                <MobileMenuContent />
-              </div>
-              {/* <!-- /.mobile-content --> */}
-            </div>
-          </nav>
-        </div>
-      </div>
-      {/* <!-- /.inner-content --> */}
-    </header>
-  );
+							<div className="mobile-content d-block d-lg-none">
+								<MobileMenuContent />
+							</div>
+							{/* <!-- /.mobile-content --> */}
+						</div>
+					</nav>
+				</div>
+			</div>
+			{/* <!-- /.inner-content --> */}
+		</header>
+	);
 };
 
 export default Header;

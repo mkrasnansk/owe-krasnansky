@@ -1,0 +1,81 @@
+/**
+ * INITIALS
+ * 	const [langs] = useState(getLang());
+ * 	const language = useSelector((state) => state.language.value);
+ * 	{langs.get("lb_welcomeTitle")[language]}
+ */
+
+export const getLang = () => {
+	const langs = new Map();
+    
+    langs.set("lb_welcomeTitle", {
+		eng: "We help shape your ideas and turn them into.",
+		sk: "Pomáhame premieňať vaše nápady na skutočnosť.",
+	});
+    langs.set("lb_aboutUsTitle", {
+		eng: "We pushing your business.",
+		sk: "Podporujeme rast vašej spoločnosti.",
+	});
+    langs.set("lb_aboutUsSubtitle", {
+		eng: "We are a start-up studio with the aim of collaborating with the best, connecting them with ideas and integrating them into a unique ecosystem.",
+		sk: "Sme start-up štúdio s cieľom spolupracovať s najlepšími, spájať ich s nápadmi a integrovať ich do jedinečného ekosystému.",
+	});
+    langs.set("lb_aboutUsAuthSubtitle", {
+		eng: "We turn ideas into reality together.",
+		sk: "Spoločne premieňame nápady na skutočnosť.",
+	});
+    langs.set("lb_oweDescribeSubtitle", {
+		eng: "Owe like our website",
+		sk: "Owe like our website",
+	});
+    langs.set("lb_videoTitle", {
+		eng: "We are there for you.",
+		sk: "Sme tu pre vás.",
+	});
+    langs.set("lb_videoSubtitle", {
+		eng: "We are helping client to create Business with our talented expert.",
+		sk: "Pomáhame klientovi vytvoriť obchod s naším talentovaným odborníkom.",
+	});
+    langs.set("lb_notAMember", {
+		eng: "Not a member yet?",
+		sk: "Ešte nie ste členom?",
+	});
+    langs.set("lb_keepLogin", {
+		eng: "Keep me logged in!",
+		sk: "Nechaj ma prihláseného!",
+	});
+    langs.set("lb_login", {
+		eng: "Log in",
+		sk: "Prihlásiť sa",
+	});
+    langs.set("lb_singup", {
+		eng: "Sign up",
+		sk: "Zaregistrovať sa",
+	});
+    langs.set("lb_forgetPass", {
+		eng: "Forget Password?",
+		sk: "Zabudnuté heslo?",
+	});
+    langs.set("lb_ourProductHeart", {
+		eng: "Our creative company is product of quality, tact, & heart.",
+		sk: "Naša kreatívna spoločnosť je produktom kvality, taktu a srdca.",
+	});
+    langs.set("lb_startStudioMission", {
+		eng: "I started startup studio with a mission to partner with creative founders connecting them with ideas and placing them on network.",
+		sk: "Založil som startup štúdio s poslaním spolupracovať s kreatívnymi zakladateľmi, spájať ich s nápadmi a umiestňovať ich na sieť.",
+	});
+    langs.set("lb_myGoalTitle", {
+		eng: "My goal is your success.",
+		sk: "Mojím cieľom je váš úspech.",
+	});
+    langs.set("lb_loveOurWork", {
+		eng: "We love our work.",
+		sk: "Milujeme našu prácu.",
+	});
+    langs.set("lb_misionQualityWeb", {
+		eng: "The mission of our company is to provide clients with quality websites that will be the basis of their online strategy.",
+		sk: "Poslaním našej spoločnosti je poskytovať klientom kvalitné webové stránky, ktoré budú základom ich online stratégie.",
+	});
+    
+    return langs;
+};

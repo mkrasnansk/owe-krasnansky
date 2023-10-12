@@ -34,13 +34,13 @@ const LoginForm = (props) => {
                         <input type="checkbox" id="remember" />
                         <label htmlFor="remember">{props.textIn.keepText}</label>
                      </div>
-                     <Link to={()=>void(0)}>Forget Password?</Link>
+                     <Link to={()=>void(0)}>{props.textIn.forgetText}</Link>
                   </div>
                   {/* <!-- /.agreement-checkbox --> */}
                </div>
 
                <div className="col-12">
-                  <button className="theme-btn-nine w-100 mt-50 mb-50">{props.textIn.idText ? props.textIn.idText : "Log in"}</button>
+                  <button className="theme-btn-nine w-100 mt-50 mb-50">{props.textIn.idText ? props.textIn.idText : props.textIn.logText }</button>
                </div>
             </div>
          </form>
