@@ -15,7 +15,7 @@ const teamContent = [
     socialList: [
       {
         icon: "fa-facebook-f",
-        link: "https://www.facebook.com/",
+        link: "https://www.facebook.com/groups/849407753525963",
       },
       {
         icon: "fa-twitter",
@@ -32,7 +32,7 @@ const teamContent = [
     socialList: [
       {
         icon: "fa-facebook-f",
-        link: "https://www.facebook.com/",
+        link: "https://www.facebook.com/groups/849407753525963",
       },
       {
         icon: "fa-twitter",
@@ -49,7 +49,7 @@ const teamContent = [
     socialList: [
       {
         icon: "fa-facebook-f",
-        link: "https://www.facebook.com/",
+        link: "https://www.facebook.com/groups/849407753525963",
       },
       {
         icon: "fa-twitter",
@@ -66,7 +66,7 @@ const teamContent = [
     socialList: [
       {
         icon: "fa-facebook-f",
-        link: "https://www.facebook.com/",
+        link: "https://www.facebook.com/groups/849407753525963",
       },
       {
         icon: "fa-twitter",
@@ -83,7 +83,7 @@ const teamContent = [
     socialList: [
       {
         icon: "fa-facebook-f",
-        link: "https://www.facebook.com/",
+        link: "https://www.facebook.com/groups/849407753525963",
       },
       {
         icon: "fa-twitter",
@@ -100,7 +100,7 @@ const teamContent = [
     socialList: [
       {
         icon: "fa-facebook-f",
-        link: "https://www.facebook.com/",
+        link: "https://www.facebook.com/groups/849407753525963",
       },
       {
         icon: "fa-twitter",

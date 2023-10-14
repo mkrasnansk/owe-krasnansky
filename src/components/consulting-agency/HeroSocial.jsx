@@ -2,7 +2,7 @@ import React from "react";
 
 const HeroSocial = () => {
   const socialContent = [
-    { name: "Fb.", link: "https://www.facebook.com/" },
+    { name: "Fb.", link: "https://www.facebook.com/groups/849407753525963" },
     { name: "Tw.", link: "https://twitter.com/home" },
     { name: "Inst.", link: "https://www.instagram.com/" },
   ];

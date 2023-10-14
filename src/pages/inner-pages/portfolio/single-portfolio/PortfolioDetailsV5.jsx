@@ -109,11 +109,6 @@ const PortfolioDetailsV5 = () => {
                     </li>
                     <li>
                       <a href="#">
-                        <i className="fab fa-twitter"></i>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="#">
                         <i className="fab fa-linkedin-in"></i>
                       </a>
                     </li>

@@ -213,7 +213,7 @@ const Portfolio17 = () => {
             </li>
             <li>
               <a href="#">
-                <i className="fab fa-instagram"></i>
+                <i className="fa-twitter"></i>
               </a>
             </li>
             <li>

@@ -4,19 +4,15 @@ const CopyrightSocial = () => {
    const socialContent = [
       {
          id: 1,
-         iconName: "fa-facebook-f",
-         socialLink: "https://www.facebook.com/",
+         iconName: "fab fa-facebook-f",
+         socialLink: "https://www.facebook.com/groups/849407753525963",
       },
       {
          id: 2,
-         iconName: "fa-twitter",
-         socialLink: "https://twitter.com/",
+         iconName: "bi bi-instagram",
+         socialLink: "https://www.instagram.com/owe.krasnansky/",
       },
-      {
-         id: 3,
-         iconName: "fa-linkedin-in",
-         socialLink: "https://www.linkedin.com/feed/",
-      },
+
    ];
 
    return (
@@ -24,7 +20,7 @@ const CopyrightSocial = () => {
          {socialContent.map((social) => (
             <li className="px-2 text-primary" key={social.id}>
                <a href={social.socialLink} target="_blank" rel="noopener noreferrer">
-                  <i className={`fab ${social.iconName}`}></i>
+                  <i className={` ${social.iconName}`}></i>
                </a>
             </li>
          ))}

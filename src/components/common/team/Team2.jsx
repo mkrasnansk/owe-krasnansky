@@ -20,8 +20,8 @@ const Team2 = () => {
           name: "Bostami Hasan",
           designation: "Developer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -38,8 +38,8 @@ const Team2 = () => {
           name: "Jannat Ferdaus",
           designation: "Marketing Lead",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -56,8 +56,8 @@ const Team2 = () => {
           name: "Jubayer Hasan",
           designation: "Developer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -74,8 +74,8 @@ const Team2 = () => {
           name: "Martin James",
           designation: "Team Lead",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -92,8 +92,8 @@ const Team2 = () => {
           name: "Jenelia Ra.",
           designation: "Designer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -110,8 +110,8 @@ const Team2 = () => {
           name: "Hasan K.",
           designation: "Designer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -128,8 +128,8 @@ const Team2 = () => {
           name: "Hasan K.",
           designation: "Designer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -146,8 +146,8 @@ const Team2 = () => {
           name: "Hasan K.",
           designation: "Designer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -169,8 +169,8 @@ const Team2 = () => {
           name: "Jubayer Hasan",
           designation: "Developer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -187,8 +187,8 @@ const Team2 = () => {
           name: "Martin James",
           designation: "Team Lead",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -205,8 +205,8 @@ const Team2 = () => {
           name: "Jenelia Ra.",
           designation: "Designer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -223,8 +223,8 @@ const Team2 = () => {
           name: "Hasan K.",
           designation: "Designer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -246,8 +246,8 @@ const Team2 = () => {
           name: "Bostami Hasan",
           designation: "Developer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -264,8 +264,8 @@ const Team2 = () => {
           name: "Jannat Ferdaus",
           designation: "Marketing Lead",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -282,8 +282,8 @@ const Team2 = () => {
           name: "Jenelia Ra.",
           designation: "Designer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -300,8 +300,8 @@ const Team2 = () => {
           name: "Hasan K.",
           designation: "Designer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -323,8 +323,8 @@ const Team2 = () => {
           name: "Jubayer Hasan",
           designation: "Developer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -341,8 +341,8 @@ const Team2 = () => {
           name: "Martin James",
           designation: "Team Lead",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -359,8 +359,8 @@ const Team2 = () => {
           name: "Jenelia Ra.",
           designation: "Designer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",
@@ -377,8 +377,8 @@ const Team2 = () => {
           name: "Hasan K.",
           designation: "Designer",
           socialList: [
-            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/" },
-            { icon: "fa-instagram", profileLink: "https://www.instagram.com/" },
+            { icon: "fa-facebook-f", profileLink: "https://www.facebook.com/groups/849407753525963" },
+            { icon: "fa-twitter", profileLink: "https://www.instagram.com/" },
             {
               icon: "fa-pinterest-p",
               profileLink: "https://www.pinterest.com/",

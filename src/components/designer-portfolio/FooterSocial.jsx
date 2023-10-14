@@ -9,7 +9,7 @@ const FooterSocial = () => {
     {
       id: 1,
       img: img1,
-      socialLink: "https://www.facebook.com/",
+      socialLink: "https://www.facebook.com/groups/849407753525963",
     },
     {
       id: 2,

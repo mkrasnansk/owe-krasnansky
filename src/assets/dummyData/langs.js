@@ -17,8 +17,8 @@ export const getLang = () => {
 		sk: "Podporujeme rast vašej spoločnosti.",
 	});
 	langs.set("lb_aboutUsSubtitle", {
-		eng: "We are a start-up studio with the aim of collaborating with the best, connecting them with ideas and integrating them into a unique ecosystem.",
-		sk: "Sme start-up štúdio s cieľom spolupracovať s najlepšími, spájať ich s nápadmi a integrovať ich do jedinečného ekosystému.",
+		eng: "We are a start-up studio focused on web development. Our goal is to prepare with the best, connect them with ideas and integrate them into a unique ecosystem.",
+		sk: "Sme start-up štúdio zamerané na tvorbu webu. Našim cieľom je spolupracovať s najlepšími, spájať ich s nápadmi a integrovať ich do jedinečného ekosystému.",
 	});
 	langs.set("lb_aboutUsAuthSubtitle", {
 		eng: "We turn ideas into reality together.",
