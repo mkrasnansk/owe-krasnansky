@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { OauthGoogleLogin } from "../../google/oauthGoogleLogin";
 
 const Signup = (props) => {
 	const [password, setPassword] = useState(false);
@@ -53,7 +54,13 @@ const Signup = (props) => {
 						<div className="agreement-checkbox  text-end">{/* <Link to={()=>void(0)}>Forget Password?</Link> */}</div>
 					</div>
 					<div className="col-12">
-						<button className="theme-btn-nine w-100 mt-50 mb-50">{props.textIn.idText}</button>
+						<div className="d-flex align-items-center gap-3">
+							<button className="theme-btn-nine w-100 mt-50 mb-50">{props.textIn.idText}</button>
+							<div> or </div>
+							<button className="theme-btn-nine p-2">
+								<OauthGoogleLogin />
+							</button>
+						</div>
 					</div>
 				</div>
 			</form>

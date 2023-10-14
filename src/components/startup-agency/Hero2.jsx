@@ -1,18 +1,20 @@
 import React, { useEffect, useState } from "react";
+import { useSelector } from "react-redux";
 import { Link } from "react-router-dom";
+import { getLang } from "../../assets/dummyData/langs";
 import LoginForm from "../common/form/LoginForm";
 import SignupForm from "../common/form/SignupForm";
 import Popup from "../common/video-popup/Popup";
-import { useSelector } from "react-redux";
-import { getLang } from "../../assets/dummyData/langs";
 
 const Hero2 = () => {
 	const language = useSelector((state) => state.language.value);
+	const [inRegistration, setInRegistration] = useState(false);
 	const [langs] = useState(getLang());
 	const [singOrLogIn, setSingOrLogIn] = useState(true);
-	const [textIn, setTextIn] = useState({ logText: langs.get("lb_login")[language], questText: langs.get("lb_notAMember")[language], keepText: langs.get("lb_keepLogin")[language], forgetText: langs.get("lb_forgetPass")[language] });
+	const [textIn, setTextIn] = useState({ logText: langs.get("lb_singup")[language], questText: langs.get("lb_notAMember")[language], keepText: langs.get("lb_keepLogin")[language], forgetText: langs.get("lb_forgetPass")[language] });
 
 	const handleClickChangeLogIn = () => {
+		setInRegistration(!inRegistration);
 		if (singOrLogIn) {
 			setTextIn({
 				idText: langs.get("lb_singup")[language],
@@ -34,7 +36,7 @@ const Hero2 = () => {
 	};
 
 	useEffect(() => {
-		setTextIn({ logText: langs.get("lb_login")[language], questText: langs.get("lb_notAMember")[language], keepText: langs.get("lb_keepLogin")[language], forgetText: langs.get("lb_forgetPass")[language] });
+		setTextIn({ logText: langs.get("lb_singup")[language], questText: langs.get("lb_notAMember")[language], keepText: langs.get("lb_keepLogin")[language], forgetText: langs.get("lb_forgetPass")[language] });
 	}, [language, langs]);
 	return (
 		<React.Fragment>
@@ -44,15 +46,15 @@ const Hero2 = () => {
 						<div className="row">
 							<div className="col-12">
 								<p className="term-text">
-									{textIn.questText}
-									<Link to={() => void 0} onClick={handleClickChangeLogIn}>
+									{!inRegistration && textIn.questText}
+									<Link to={() => void 0} onClick={handleClickChangeLogIn} className="ms-2">
 										{textIn.logText}
 									</Link>
 								</p>
 							</div>
 						</div>
 						<div className="row">
-							<div className="col-lg-6 ">{singOrLogIn ? <LoginForm textIn={textIn} /> : <SignupForm textIn={textIn} />}</div>
+							<div className="col-lg-6 ">{singOrLogIn ? <LoginForm textIn={{ ...textIn, logText: langs.get("lb_login")[language] }} /> : <SignupForm textIn={textIn} />}</div>
 							<div className="col-lg-5 ms-auto">
 								<div className="d-flex align-items-center">
 									<h2 className="hero-heading">{langs.get("lb_videoTitle")[language]}</h2>
