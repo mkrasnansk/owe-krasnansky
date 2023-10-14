@@ -1,26 +1,29 @@
-import React from "react";
+import React, { useState } from "react";
+import { getLang } from "../../../assets/dummyData/langs";
+import { useSelector } from "react-redux";
 
 const FooterNewsletter = () => {
-   const handleSubmit = (event) => {
-      event.preventDefault();
-   };
+	const [langs] = useState(getLang());
+	const language = useSelector((state) => state.language.value);
 
-   return (
-      <div className="newsletter">
-         <h5 className="title">Newslettert</h5>
-         <p>
-            If you want to know all the <span> news </span>about us.
-         </p>
+	const handleSubmit = (event) => {
+		event.preventDefault();
+	};
 
-         <form onClick={handleSubmit}>
-            <input type="email" placeholder="Enter your email" />
-            <button className="ripple-btn">Sign Up</button>
-         </form>
-         {/* End form */}
+	return (
+		<div className="newsletter">
+			<h5 className="title">Newslettert</h5>
+			<p>{langs.get("lb_msgNewsletter")[language]}</p>
 
-         <div className="info">We only send interesting and relevant emails.</div>
-      </div>
-   );
+			<form onClick={handleSubmit}>
+				<input type="email" placeholder={langs.get("lb_msgEnterEmail")[language]} />
+				<button className="btn ripple-btn text-nowrap w-auto">{langs.get("lb_singup")[language]}</button>
+			</form>
+			{/* End form */}
+
+			<div className="info ">{langs.get("lb_msgNewsletterRelevant")[language]}</div>
+		</div>
+	);
 };
 
 export default FooterNewsletter;

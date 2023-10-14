@@ -7,24 +7,27 @@ import "slick-carousel/slick/slick.css";
 import ScrollToTop from "./components/elements/ScrollToTop";
 import { store } from "./redux/store";
 import AllRoutes from "./router/AllRoutes";
+import { BackButton } from "./components/BackButton";
 
 function App() {
-   // aos animation activation
-   useEffect(() => {
-      AOS.init({
-         duration: 1200,
-      });
-   }, []);
+	// aos animation activation
 
-   return (
-      <Provider store={store}>
-         <div className="h-100">
-            <AllRoutes />
-            <ScrollToTop />
-            <ToastContainer />
-         </div>
-      </Provider>
-   );
+	useEffect(() => {
+		AOS.init({
+			duration: 1200,
+		});
+	}, []);
+
+	return (
+		<Provider store={store}>
+			<div className="h-100">
+				<AllRoutes />
+				<BackButton />
+				<ScrollToTop />
+				<ToastContainer />
+			</div>
+		</Provider>
+	);
 }
 
 export default App;

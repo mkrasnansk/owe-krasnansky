@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import logo from "../../assets/images/logo/vCamp_12.png";
+import logo from "../../assets/images/svg/logolike.svg";
 import { Link } from "react-router-dom";
 import MegaMenuOne from "../common/header/mega-menu/MegaMenuOne";
 import MobileMenuContent from "../common/header/mega-menu/MobileMenuContent";
@@ -19,7 +19,7 @@ const Header = () => {
 
   return (
     <header
-      className={`theme-main-menu sticky-menu theme-menu-seven white-vr ${
+      className={`bg-dark theme-main-menu sticky-menu theme-menu-seven white-vr ${
         navbar ? "fixed" : ""
       } `}
     >
@@ -61,7 +61,7 @@ const Header = () => {
           <div className="right-widget d-flex align-items-center">
             <Link to="/sign-in" className="d-flex align-items-center login-btn">
               <img
-                src={require("../../assets/images/icon/icon_44.svg").default}
+                src={require("../../assets/images/icon/icon_91.svg").default}
                 alt="icon"
               />
               <span className="font-zen">login</span>

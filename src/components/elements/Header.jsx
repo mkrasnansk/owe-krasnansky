@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import logo from "../../assets/images/logo/vCamp_09.svg";
+import logo from "../../assets/images/svg/logolike.svg";
 
 const Header = () => {
   const [navbar, setNavbar] = useState(false);

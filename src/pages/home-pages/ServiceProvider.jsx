@@ -296,7 +296,7 @@ const ServiceProvider = () => {
                 <Link to="/">
                   <img
                     src={
-                      require("../../assets/images/logo/vCamp_03.svg").default
+                      require("../../assets/images/svg/logolike.svg").default
                     }
                     alt=""
                   />

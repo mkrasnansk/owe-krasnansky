@@ -7,7 +7,7 @@ const SidebarHeader = () => {
       <div className="logo">
         <Link to="/">
           <img
-            src={require("../../../../assets/images/logo/vCamp_01.svg").default}
+            src={require("../../../../assets/images/svg/logolike.svg").default}
             alt="brand"
             width="127"
           />

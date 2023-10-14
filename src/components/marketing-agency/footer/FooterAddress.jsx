@@ -9,7 +9,7 @@ const FooterAddress = () => {
         <br /> United States
       </p>
       <a href="mailto:ibthemes21@gmail.com" className="email tran3s">
-        ask@vcamp.com
+        miso.krasnansky@gmail.com
       </a>
       <h5 className="title sm font-zen">Call us at</h5>
       <a href="tel:230750009" className="call tran3s">

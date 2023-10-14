@@ -87,7 +87,7 @@ const UiMenuV2 = () => {
                 <Link to="/">
                   <img
                     src={
-                      require("../../../../assets/images/logo/vCamp_03.svg")
+                      require("../../../../assets/images/svg/logolike.svg")
                         .default
                     }
                     alt=""

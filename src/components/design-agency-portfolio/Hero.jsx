@@ -26,7 +26,7 @@ const Hero = () => {
                   href="mailto:ibthemes21@gmail.com"
                   className="mail-info tran3s"
                 >
-                  hey@vcampdesign.com
+                  miso.krasnansky@gmail.com
                 </a>
               </div>
             </div>

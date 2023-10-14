@@ -232,7 +232,7 @@ const Startup = () => {
                 <Link to="/">
                   <img
                     src={
-                      require("../../assets/images/logo/vCamp_01.svg").default
+                      require("../../assets/images/svg/logolike.svg").default
                     }
                     alt=""
                   />

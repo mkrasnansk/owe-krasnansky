@@ -17,7 +17,7 @@ const FooterThree = () => {
       <li className="logo text-center">
         <Link to="/">
           <img
-            src={require("../../../assets/images/logo/vCamp.svg").default}
+            src={require("../../../assets/images/svg/logolike.svg").default}
             alt="logo"
           />
         </Link>

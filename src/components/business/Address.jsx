@@ -1,7 +1,7 @@
 import React from "react";
-import icon1 from "../../assets/images/icon/icon_17.svg";
-import icon2 from "../../assets/images/icon/icon_18.svg";
-import icon3 from "../../assets/images/icon/icon_19.svg";
+import icon1 from "../../assets/images/svg/logolike.svg";
+import icon2 from "../../assets/images/svg/logolike.svg";
+import icon3 from "../../assets/images/svg/logolike.svg";
 import { Link } from "react-router-dom";
 
 const Address = () => {
@@ -44,7 +44,7 @@ const Address = () => {
 					<p>
 						live chat service <br />
 						<Link to="#" className="webaddress">
-							www.vcamplivechat.com
+							owe.krasnansky.com
 						</Link>
 					</p>
 				</>

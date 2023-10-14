@@ -13,7 +13,7 @@ const Hero = () => {
 					<div className="ct-text">Contact me for hire </div>
 					<div className="mt-5 mb-80 lg-mb-40">
 						<Link to="mailto:ibthemes21.com" className="mail-info tran3s">
-							hey@vcampdesign.com
+							miso.krasnansky@gmail.com
 						</Link>
 					</div>
 					<Link to="/" className="theme-btn-fourteen">

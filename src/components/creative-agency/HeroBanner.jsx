@@ -66,7 +66,7 @@ const HeroBanner = () => {
       </div>
       {/* End .row */}
 
-      <img src={shape3} alt="shape" className="shapes shape-one" />
+      <img src={screen2} alt="shape" className="shapes shape-one" />
     </div>
     //   {/* <!-- /.main-content --> */}
   );

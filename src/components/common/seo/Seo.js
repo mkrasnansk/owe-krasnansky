@@ -9,7 +9,6 @@ const Seo = ({ title }) => {
         name="description"
         content="Web site created using create-react-app"
       />
-      <link rel="canonical" href="https://themeforest.net/user/ib-themes" />
       <meta property="og:title" content="A very important title" />
     </Helmet>
   );

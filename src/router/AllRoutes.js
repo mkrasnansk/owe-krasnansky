@@ -15,6 +15,7 @@ import DesignAgencyPortfolio from "../pages/home-pages/DesignAgencyPortfolio";
 import MarketingAgency from "../pages/home-pages/MarketingAgency";
 import DesignerPortfolio from "../pages/home-pages/DesignerPortfolio";
 import PhotographerPortfolio from "../pages/home-pages/PhotographerPortfolio";
+import CreativeAgency from "../pages/home-pages/CreativeAgency";
 
 // All Elements  dropdown Heading inner pages
 
@@ -46,6 +47,7 @@ const AllRoutes = (props) => {
 				<Route path="/marketing-agency" element={<MarketingAgency />} />
 				<Route path="/designer-portfolio" element={<DesignerPortfolio />} />
 				<Route path="/photographer-portfolio" element={<PhotographerPortfolio />} />
+				<Route path="/creative-agency" element={<CreativeAgency />} />
                 
 				{/* <Route path="/coming-soon" element={<ComingSoon />} /> */}
 

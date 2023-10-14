@@ -16,7 +16,7 @@ const homeMegaMenuData = [
 		id: 1,
 		img: home02,
 		title: "Creative Agency",
-		routeLink: "/",
+		routeLink: "/creative-agency",
 		comingSoonClass: "",
 		comingSoon: "",
 		cursorEvent: "",
@@ -60,17 +60,17 @@ const homeMegaMenuData = [
 		comingSoonClass: "",
 		comingSoon: "",
 		cursorEvent: "",
-		dealyAnimTime: 400,
+		dealyAnimTime: 100,
 	},
 	{
 		id: 6,
 		img: home06,
 		title: "Startup Agency",
-		routeLink: "/startup-agency",
+		routeLink: "/",
 		comingSoonClass: "",
 		comingSoon: "",
 		cursorEvent: "",
-		dealyAnimTime: 500,
+		dealyAnimTime: 200,
 	},
 	{
 		id: 7,
@@ -80,7 +80,7 @@ const homeMegaMenuData = [
 		comingSoonClass: "",
 		comingSoon: "",
 		cursorEvent: "",
-		dealyAnimTime: 600,
+		dealyAnimTime: 300,
 	},
 	{
 		id: 8,
@@ -90,7 +90,7 @@ const homeMegaMenuData = [
 		comingSoonClass: "",
 		comingSoon: "",
 		cursorEvent: "",
-		dealyAnimTime: 700,
+		dealyAnimTime: 100,
 	},
 	{
 		id: 9,
@@ -100,7 +100,7 @@ const homeMegaMenuData = [
 		comingSoonClass: "",
 		comingSoon: "",
 		cursorEvent: "",
-		dealyAnimTime: 800,
+		dealyAnimTime: 200,
 	},
 	{
 		id: 10,
@@ -110,7 +110,7 @@ const homeMegaMenuData = [
 		comingSoonClass: "",
 		comingSoon: "",
 		cursorEvent: "",
-		dealyAnimTime: 900,
+		dealyAnimTime: 300,
 	},
 	{
 		id: 11,
@@ -120,7 +120,7 @@ const homeMegaMenuData = [
 		comingSoonClass: "",
 		comingSoon: "",
 		cursorEvent: "",
-		dealyAnimTime: 1000,
+		dealyAnimTime: 100,
 	},
 	{
 		id: 12,
@@ -130,7 +130,7 @@ const homeMegaMenuData = [
 		comingSoonClass: "",
 		comingSoon: "",
 		cursorEvent: "",
-		dealyAnimTime: 1100,
+		dealyAnimTime: 200,
 	},
 ];
 

@@ -28,7 +28,7 @@ const Header = ({ className = "" }) => {
           <div className="logo">
             <Link to="/">
               <img
-                src={require("../../assets/images/logo/vCamp_09.svg").default}
+                src={require("../../assets/images/svg/logolike.svg").default}
                 alt="brand"
                 style={{ height: "40px" }}
               />

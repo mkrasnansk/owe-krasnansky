@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import HeaderModal from "./HeaderModal";
-import logo from "../../../assets/images/logo/vCamp_13.png";
+import logo from "../../../assets/images/svg/logolike.svg";
 import { Link } from "react-router-dom";
 
 const Header = () => {

@@ -68,7 +68,7 @@ const FeedbackSlider = () => {
                   <span>{item.title}</span>
                   <img
                     src={
-                      require("../../assets/images/icon/icon_28.svg").default
+                      require("../../assets/images/svg/logolike.svg").default
                     }
                     alt="icon"
                   />

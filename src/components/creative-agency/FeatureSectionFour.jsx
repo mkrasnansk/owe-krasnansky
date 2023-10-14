@@ -39,7 +39,7 @@ const FeatureSectionFour = () => {
 
   return (
     <>
-      <img src={shapeImg} alt="shape" className="shapes shape-one" />
+      <img src={icon1} alt="shape" className="shapes shape-one" />
       {/* End shape image */}
 
       <div className="container">

@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import logo from "../../assets/images/logo/vCamp_14.png";
+import logo from "../../assets/images/svg/logolike.svg";
 import FooterSocial from "./FooterSocial";
 
 const Footer = () => {
@@ -19,7 +19,7 @@ const Footer = () => {
           alt=""
           className="me-2"
         />
-        <a href="mailto:askreza@vcamp.com">askreza@vcamp.com</a>
+        <a href="mailto:miso.krasnansky@gmail.com">contact</a>
       </p>
       {/* End copyright */}
 

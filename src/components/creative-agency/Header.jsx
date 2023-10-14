@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import logo from "../../assets/images/logo/vCamp_01.png";
+import logo from "../../assets/images/svg/logolike.svg";
 import MegaMenuOne from "../common/header/mega-menu/MegaMenuOne";
 import MobileMenuContent from "../common/header/mega-menu/MobileMenuContent";
 import TopPopupSearchCanvas from "./TopPopupSearchCanvas";

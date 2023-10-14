@@ -33,7 +33,7 @@ const TextBlockTwo = () => {
          
           <div className="quote-wrapper">
             <img
-              src={require("../../assets/images/icon/icon_10.svg").default}
+              src={require("../../assets/images/svg/logolike.svg").default}
               alt="icon"
               className="icon"
             />

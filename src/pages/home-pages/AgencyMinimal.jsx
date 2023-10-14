@@ -340,7 +340,7 @@ const AgencyMinimal = () => {
                         <Link to="/">
                           <img
                             src={
-                              require("../../assets/images/logo/vCamp_02.svg")
+                              require("../../assets/images/svg/logolike.svg")
                                 .default
                             }
                             alt="brand"

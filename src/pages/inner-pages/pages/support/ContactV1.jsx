@@ -102,7 +102,7 @@ const ContactV1 = () => {
                         <Link to="/">
                           <img
                             src={
-                              require("../../../../assets/images/logo/vCamp_01.svg")
+                              require("../../../../assets/images/svg/logolike.svg")
                                 .default
                             }
                             alt="brand"

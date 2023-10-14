@@ -202,7 +202,7 @@ const CreativeAgency = () => {
                   <FromStyleOne />
                   {/* <!-- /.form-style-one --> */}
                   <img
-                    src={shapeImg}
+                    src={require("../../assets/images/svg/logolike.svg").default}
                     alt="shape"
                     className="shapes shape-one"
                   />
@@ -291,7 +291,7 @@ const CreativeAgency = () => {
                         <Link to="/">
                           <img
                             src={
-                              require("../../assets/images/logo/vCamp_01.svg")
+                              require("../../assets/images/svg/logolike.svg")
                                 .default
                             }
                             alt="brand"

@@ -34,7 +34,7 @@ const HeroBanner = () => {
             >
               <span>View Case Stidues</span>{" "}
               <img
-                src={require("../../assets/images/icon/icon_37.svg").default}
+                src={require("../../assets/images/svg/logolike.svg").default}
                 alt="icon"
                 className="ms-3"
               />

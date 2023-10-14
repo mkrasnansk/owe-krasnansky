@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import logo from "../../../assets/images/logo/vCamp_10.png";
+import logo from "../../../assets/images/svg/logolike.svg";
 import Social from "./Social";
 
 const FooterBottom = () => {
@@ -25,13 +25,9 @@ const FooterBottom = () => {
       <div className="col-sm-4 order-sm-1 mb-15">
         <p className="text-center m0">
           Made with love{" "}
-          <a
-            href="https://themeforest.net/user/ib-themes"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            ib-themes
-          </a>
+        	<a href="https://owe.krasnansky.org" target="_blank" rel="noopener noreferrer">
+							owe{" "}
+						</a>{" "}
         </p>
       </div>
     </div>

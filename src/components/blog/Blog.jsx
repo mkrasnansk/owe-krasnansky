@@ -25,7 +25,7 @@ const Blog = () => {
             <img src={item.icon} alt="icon" className="logo" />
             <Link to="/blog-details-v3" className="read-more tran3s">
               <img
-                src={require("../../assets/images/icon/icon_16.svg").default}
+                src={require("../../assets/images/svg/logolike.svg").default}
                 alt="icon"
               />
             </Link>

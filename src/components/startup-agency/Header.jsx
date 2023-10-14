@@ -4,12 +4,14 @@ import MobileMenuContent from "../common/header/mega-menu/MobileMenuContent";
 import ScrollspyNav from "react-scrollspy-nav";
 import { useDispatch, useSelector } from "react-redux";
 import { changeLanguage } from "../../redux/features/language-slice";
+import { getLang } from "../../assets/dummyData/langs";
 
 const Header = () => {
 	const [navbar, setNavbar] = useState(false);
-
+	const [langs] = useState(getLang());
 	const language = useSelector((state) => state.language.value);
 	const dispatch = useDispatch();
+
 	const changeBackground = () => {
 		if (window.scrollY >= 95) {
 			setNavbar(true);
@@ -25,10 +27,10 @@ const Header = () => {
 	window.addEventListener("scroll", changeBackground);
 
 	const menuContent = [
-		{ itemName: "About us", hrefId: "#about" },
-		{ itemName: "Join us", hrefId: "#join-us" },
-		{ itemName: "Gallery", hrefId: "#gallery" },
-		{ itemName: "Contact", hrefId: "#contact" },
+		{ itemName: langs.get("lb_menuAboutUs")[language], hrefId: "#about" },
+		{ itemName: langs.get("lb_menuJoinUs")[language], hrefId: "#join-us" },
+		{ itemName: langs.get("lb_menuGallery")[language], hrefId: "#gallery" },
+		{ itemName: langs.get("lb_menuContact")[language], hrefId: "#contact" },
 	];
 
 	return (
@@ -51,6 +53,9 @@ const Header = () => {
 						</button>
 						<div className="collapse navbar-collapse dark-style" id="navbarNav">
 							<ScrollspyNav scrollTargetIds={["about", "join-us", "gallery", "contact"]} offset={0} activeNavClass="active" scrollDuration="100" headerBackground="true">
+								<button className=" d-lg-none theme-btn-twelve ripple-btn w-100 mb-3" onClick={handleChangeLanguage}>
+									{language === "eng" ? "ENG" : "SVK"}
+								</button>
 								<ul className="navbar-nav">
 									{menuContent.map((list, i) => (
 										<li className="nav-item" key={i}>
