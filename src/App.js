@@ -8,6 +8,7 @@ import ScrollToTop from "./components/elements/ScrollToTop";
 import { store } from "./redux/store";
 import AllRoutes from "./router/AllRoutes";
 import { BackButton } from "./components/BackButton";
+import { checkToken } from "./assets/dummyData/axiosCalls";
 
 function App() {
 	// aos animation activation
@@ -16,6 +17,24 @@ function App() {
 		AOS.init({
 			duration: 1200,
 		});
+	}, []);
+
+	useEffect(() => {
+		try {
+			checkToken()
+				.then((res) => {
+					if (res && res.status === 200) {
+						console.log("oK tok");
+					} else {
+						sessionStorage.removeItem("token");
+					}
+				})
+				.catch((err) => {
+					console.error(err);
+				});
+		} catch (error) {
+			console.error(error);
+		}
 	}, []);
 
 	return (

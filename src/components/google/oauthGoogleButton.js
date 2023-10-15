@@ -1,12 +1,24 @@
 import { useGoogleLogin } from "@react-oauth/google";
 import { motion } from "framer-motion";
 import React from "react";
+import { checkGoogleAuth } from "../../assets/dummyData/axiosCalls";
+import { useDispatch } from "react-redux";
+import { setUser } from "../../redux/features/logedUser-slice";
 
 export const OauthGoogleButton = (props) => {
+	const dispatch = useDispatch();
+
 	const googleLogin = useGoogleLogin({
 		flow: "auth-code",
 		onSuccess: async (codeResponse) => {
-			// console.log(codeResponse);
+			const res = await checkGoogleAuth(codeResponse);
+			if ((res.status && res.status === 200) || (res.status && res.status === 204)) {
+				dispatch(setUser(res.data.user));
+				localStorage.setItem("logedUser", res.data.user);
+				console.log(res, "OK");
+			} else {
+				console.log(res, "ERR");
+			}
 		},
 		onError: (errorResponse) => console.log(errorResponse),
 	});

@@ -153,6 +153,10 @@ export const getLang = () => {
 		eng: "Enter your email",
 		sk: "Zadajte svoj e-mail",
 	});
+	langs.set("lb_youAreIn", {
+		eng: "You are logged in",
+		sk: "Ste prihlásený",
+	});
 
 	return langs;
 };

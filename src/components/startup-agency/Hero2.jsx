@@ -12,6 +12,7 @@ const Hero2 = () => {
 	const [langs] = useState(getLang());
 	const [singOrLogIn, setSingOrLogIn] = useState(true);
 	const [textIn, setTextIn] = useState({ logText: langs.get("lb_singup")[language], questText: langs.get("lb_notAMember")[language], keepText: langs.get("lb_keepLogin")[language], forgetText: langs.get("lb_forgetPass")[language] });
+	const logedUser = useSelector((state) => state.logedUser.value);
 
 	const handleClickChangeLogIn = () => {
 		setInRegistration(!inRegistration);
@@ -43,18 +44,27 @@ const Hero2 = () => {
 			<div id="join-us" className="  pt-1">
 				<div className="hero-banner-eight mt-225 md-mt-150 ">
 					<div className="container">
-						<div className="row">
-							<div className="col-12">
-								<p className="term-text">
-									{!inRegistration && textIn.questText}
-									<Link to={() => void 0} onClick={handleClickChangeLogIn} className="ms-2">
-										{textIn.logText}
-									</Link>
-								</p>
+						{!logedUser && (
+							<div className="row">
+								<div className="col-12">
+									<p className="term-text">
+										{!inRegistration && textIn.questText}
+										<Link to={() => void 0} onClick={handleClickChangeLogIn} className="ms-2">
+											{textIn.logText}
+										</Link>
+									</p>
+								</div>
 							</div>
-						</div>
+						)}
 						<div className="row">
-							<div className="col-lg-6 ">{singOrLogIn ? <LoginForm textIn={{ ...textIn, logText: langs.get("lb_login")[language] }} /> : <SignupForm textIn={textIn} />}</div>
+							{!logedUser ? (
+								<div className="col-lg-6 ">{singOrLogIn ? <LoginForm textIn={{ ...textIn, logText: langs.get("lb_login")[language] }} /> : <SignupForm textIn={textIn} />}</div>
+							) : (
+								<div className="col-lg-6 ">
+									<h2 className="hero-heading">{langs.get("lb_youAreIn")[language]}</h2>
+									<p className="hero-sub-heading text-lg">{logedUser}</p>
+								</div>
+							)}
 							<div className="col-lg-5 ms-auto">
 								<div className="d-flex align-items-center">
 									<h2 className="hero-heading">{langs.get("lb_videoTitle")[language]}</h2>
