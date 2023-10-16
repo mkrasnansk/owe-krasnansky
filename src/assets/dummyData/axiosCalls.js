@@ -7,7 +7,6 @@ if (process.env.REACT_APP_NODE_ENV !== "prod") {
 	link = "https://cv-23-backend.onrender.com/";
 }
 
-
 export const checkToken = async () => {
 	let getLink = `${link}users/check`;
 	let token = sessionStorage.getItem("token");
@@ -35,8 +34,10 @@ export const checkGoogleAuth = async (data) => {
 			.catch((error) => {
 				return { status: 500, user: error };
 			});
+		console.log(result);
+
 		if (result.status === 200) {
-			return googleRegOrLogin(result.data);
+			return await googleRegOrLogin(result.data);
 		}
 	} catch (error) {
 		return { status: 500, user: error };
@@ -53,6 +54,7 @@ export const googleRegOrLogin = async (data) => {
 				data,
 			})
 			.catch((error) => {
+				console.log("ERR REG OR LOGIN");
 				return { status: error.response.status, message: error.response.statusText };
 			});
 		if (result.data.token) {
@@ -60,6 +62,7 @@ export const googleRegOrLogin = async (data) => {
 		}
 		return result;
 	} catch (error) {
+		console.log("ERR TRI CATCH");
 		return error;
 	}
 };
