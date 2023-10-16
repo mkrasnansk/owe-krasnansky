@@ -157,6 +157,78 @@ export const getLang = () => {
 		eng: "You are logged in",
 		sk: "Ste prihlásený",
 	});
+	langs.set("lb_ourAddress", {
+		eng: "Our Address",
+		sk: "Naša adresa",
+	});
+	langs.set("lb_contactInfo", {
+		eng: "Contact Info",
+		sk: "Kontaktné informácie",
+	});
+	langs.set("lb_leaveMsg", {
+		eng: "Leave us a message",
+		sk: "Zanechajte nám správu",
+	});
+	langs.set("lb_btnContactForm", {
+		eng: "Contact Form",
+		sk: "Kontaktný formulár",
+	});
+	langs.set("lb_FirstName", {
+		eng: "First Name",
+		sk: "Krstné meno",
+	});
+	langs.set("lb_LastName", {
+		eng: "Last Name",
+		sk: "Priezvisko",
+	});
+	langs.set("lb_Message", {
+		eng: "Message",
+		sk: "Správa",
+	});
+	langs.set("lb_YourMessage", {
+		eng: "Your message",
+		sk: "Vaša správa",
+	});
+	langs.set("lb_btnSendMsg", {
+		eng: "Send Message",
+		sk: "Poslať správu",
+	});
+	langs.set("lb_SelectService", {
+		eng: "Select Service",
+		sk: "Vyberte Službu",
+	});
+	langs.set("lb_Information", {
+		eng: "Information",
+		sk: "Informácie",
+	});
+	langs.set("lb_DigitalMarketing", {
+		eng: "Digital Marketing",
+		sk: "Digitálny marketing",
+	});
+	langs.set("lb_WebDesign", {
+		eng: "Web Design",
+		sk: "Vzhľad stránky",
+	});
+	langs.set("lb_WebAnalytics", {
+		eng: "Web Analytics",
+		sk: "Webová analýza",
+	});
+	langs.set("lb_WebProgramming", {
+		eng: "Web Programming",
+		sk: "Webové programovanie",
+	});
+	langs.set("lb_Price", {
+		eng: "Price",
+		sk: "Cena",
+	});
+	langs.set("lb_msgSendSuccess", {
+		eng: "Message was succesfully sent",
+		sk: "Správa bola úspešne odoslaná",
+	});
+	langs.set("lb_msgSendError", {
+		eng: "Nepodarilo sa odoslať",
+		sk: "Failed to send",
+	});
 
 	return langs;
 };

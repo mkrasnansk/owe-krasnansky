@@ -7,6 +7,26 @@ if (process.env.REACT_APP_NODE_ENV !== "prod") {
 	link = "https://cv-23-backend.onrender.com/";
 }
 
+
+export const sendContactMail = async (objSend) => {
+	let getLink = `${link}sendMail/owecontact`;
+	try {
+		const result = await axios
+			.post(getLink, {
+				headers: {
+					"Content-Type": "application/json",
+				},
+				objSend,
+			})
+			.catch((error) => {
+				return 500;
+			});
+		return result;
+	} catch (error) {
+		return error;
+	}
+};
+
 export const checkToken = async () => {
 	let getLink = `${link}users/check`;
 	let token = sessionStorage.getItem("token");
